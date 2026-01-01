@@ -1,0 +1,18 @@
+.weekly-report-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 32px;
+}
+
+.action-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+

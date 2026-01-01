@@ -1,0 +1,50 @@
+.duplicate-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.duplicate-item {
+  padding: 12px;
+  background: #ffffff;
+  border-radius: 4px;
+  border: 1px solid #ffc107;
+}
+
+.item-header {
+  margin-bottom: 8px;
+}
+
+.section-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  background: #ffc107;
+  color: #856404;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.item-content {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.item-label {
+  font-weight: 500;
+  color: #34495e;
+  min-width: 80px;
+}
+
+.item-value {
+  flex: 1;
+  color: #2c3e50;
+}
+
+.duplicate-content {
+  color: #dc3545;
+  font-weight: 500;
+}
+
